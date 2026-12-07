@@ -1,7 +1,7 @@
 {
-  "version": "4.0.0",
-  "build_number": 7,
-  "download_url": "https://github.com/adrianodeoliveiralima2-lab/treino-pro-updates/releases/download/v4.0.0/Treino-Pro-4.0.apk",
-  "changelog": "Nova identidade visual inspirada no IronPulse, painel renovado, navegação aprimorada e área exclusiva para treino ativo. Biblioteca visual offline mantida. Versão de teste.",
+  "version": "4.1.0",
+  "build_number": 8,
+  "download_url": "https://github.com/adrianodeoliveiralima2-lab/treino-pro-updates/releases/download/v4.1.0/Treino-Pro-4.1.apk",
+  "changelog": "Dashboard personalizado, perfil, assistente offline, descanso com som e vibração, substituição de exercícios, gráficos, calendário e backup aprimorados. Versão de teste.",
   "mandatory": false
 }
