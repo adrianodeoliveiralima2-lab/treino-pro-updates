@@ -1,7 +1,7 @@
 {
-  "version": "3.1.0",
-  "build_number": 6,
-  "download_url": "https://github.com/adrianodeoliveiralima2-lab/treino-pro-updates/releases/download/v3.1.0/Treino-Pro-3.1.apk",
-  "changelog": "Biblioteca visual com 136 fotografias, animações em 68 exercícios, reprodução, pausa, zoom e referências de vídeos. Melhorias no carregamento das imagens.",
+  "version": "4.0.0",
+  "build_number": 7,
+  "download_url": "https://github.com/adrianodeoliveiralima2-lab/treino-pro-updates/releases/download/v4.0.0/Treino-Pro-4.0.apk",
+  "changelog": "Nova identidade visual inspirada no IronPulse, painel renovado, navegação aprimorada e área exclusiva para treino ativo. Biblioteca visual offline mantida. Versão de teste.",
   "mandatory": false
 }
